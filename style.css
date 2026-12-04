@@ -2,7 +2,7 @@ body {
   max-width: 900px;
   margin: 40px auto;
   padding: 20px;
-  font-family: "JetBrains Mono", monospace;
+  font-family: monospace;
   line-height: 1.7;
   background-color: #0d1117;
   color: #c9d1d9;
@@ -10,7 +10,7 @@ body {
 
 a {
   color: #4da3ff;
-  text-decoration: underline;
+  text-decoration: none;
 }
 
 a:hover {
@@ -18,15 +18,19 @@ a:hover {
   text-decoration: underline;
 }
 
-h1{
+h1 {
   color: #58a6ff;
   border-bottom: 2px solid #21262d;
   padding-bottom: 10px;
 }
 
-h2{
+h2 {
   color: #3fb950;
   margin-top: 35px;
+}
+
+h3 {
+  color: #58a6ff;
 }
 
 ul {
@@ -51,5 +55,11 @@ code {
   background: #161b22;
   padding: 30px;
   border: 1px solid #30363d;
-  border-radius: 8px;
+  border-radius: 10px;
 }
+
+.subtitle {
+  color: #8b949e;
+}
+
+
